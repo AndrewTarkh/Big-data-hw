@@ -14,7 +14,9 @@ chmod +x run.sh
 Все объекты созданы в схеме team02 с индивидуальным префиксом team02_amtarkhanov_:
 
 team02.team02_amtarkhanov_ext - внешняя таблица;
+
 team02.team02_amtarkhanov_taxi - основная распределённая таблица поездок;
+
 team02.team02_amtarkhanov_daily - витрина-агрегат по дням.
 
 ## Выбор ключа дистрибуции и обоснование
