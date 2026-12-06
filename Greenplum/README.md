@@ -24,22 +24,28 @@ team02.team02_amtarkhanov_daily - витрина-агрегат по дням.
 ## Результаты самопроверки
 
 Размер таблиц:
+
 ![alt text](evidences/size.png)
 
 Число строк:
+
 ![alt text](evidences/lenstr1.png)
 ![alt text](evidences/lenstr2.png)
 
 Распределение по сегментам:
+
 ![alt text](evidences/raspred.png)
 
 Аналитический запрос №1 (топ-10 зон посадки, JOIN с public.taxi_zones):
+
 ![alt text](evidences/analitic1.png)
 
 Аналитический запрос №2 (статистика по vendor_id):
+
 ![alt text](evidences/analitic2.png)
 
 Витрина team02.team02_amtarkhanov_daily:
+
 ![alt text](evidences/mirror.png)
 
 ## Остановка работы:
