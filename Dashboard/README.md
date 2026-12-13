@@ -11,19 +11,13 @@ chmod +x run.sh
 ```
 ## Визуализации
 
-################################################################
-Название дашборда: team02_amtarkhanov_taxi_dashboard
+Добавленная визуализация: Таблица по дням (`user_team02_amtarkhanov_daily_stats`: `pickup_day`, `trips`, `revenue`, `avg_dist`) на базе `team02.team02_amtarkhanov_daily`.
 
-Источники данных: team02.team02_amtarkhanov_taxi; team02.team02_amtarkhanov_daily; public.taxi_zones.
+Веб интерейс:
 
-Добавленные визуализации:
+![alt text](evidences/dashboard.png)
 
-Линейный/столбчатый график по дням (pickup_day → trips, revenue, avg_dist) на базе team02.team02_amtarkhanov_daily.
-
-Бар-чарт по районам (borough → trips, avg_dist).
-
-Сравнительная таблица / бар-чарт по vendor_id (trips, avg_pass, avg_amount).
-################################################################
+Сам дашборд находится в файле user-team-02-amtarkhanov-taxi-2026-12-13T11-14-38.344Z текущей папки.
 
 ## Выбор ключа дистрибуции и обоснование
 
